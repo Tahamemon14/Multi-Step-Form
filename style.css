@@ -1,0 +1,21 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+
+.form-container { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 400px; }
+
+.progress-container { background: #e0e0e0; border-radius: 5px; margin-bottom: 20px; height: 10px; overflow: hidden; }
+
+.progress-bar { background: #28a745; height: 100%; width: 33%; transition: width 0.4s ease; }
+
+.form-step { display: none; transition: opacity 0.5s ease-in-out; }
+
+.form-step.active { display: block; }
+
+input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+
+.btn-group { display: flex; justify-content: space-between; margin-top: 20px; }
+
+button { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+
+.next-btn { background: #007bff; color: white; }
+.prev-btn { background: #6c757d; color: white; }
+button[type="submit"] { background: #28a745; color: white; }
